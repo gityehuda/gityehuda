@@ -42,7 +42,7 @@ I'm an undergraduate student enrolled in a major of Game Application of Technolo
   <tbody>
     <tr>
       <td> <img src="https://github.com/gityehuda/gityehuda/blob/main/img/Space%20Assault%20-%20Made%20with%20Clipchamp.gif"> </td>
-      <td> <img src="https://github.com/gityehuda/gityehuda/blob/main/img/Cleanscipline%20-%20Made%20with%20Clipchamp.gif"> </td>
+      <td> <img src="https://github.com/gityehuda/gityehuda/blob/main/img/Video%20Project%2016.gif"> </td>
     </tr>
     <tr>
       <td vallign="text-top"> Space Assault is a 2D Top Down Shooter that takes place. The player is tasked as a pilot of a spaceship to destroy enemy spaceships as many as possible while trying to survive in the wild space. </td>
