@@ -36,7 +36,7 @@ I'm an undergraduate student enrolled in a major of Game Application of Technolo
   <thead>
     <tr>
       <th width="50%"> Space Assault </th>
-      <th width="50%"> Cleanscipline </th>
+      <th width="50%"> Naval Legends </th>
     </tr>
   </thead>
   <tbody>
